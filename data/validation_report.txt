@@ -1,0 +1,20 @@
+KPI data validation report
+===============================
+Total rows read:   1249
+Rows passed:       1236
+Rows rejected:     13
+
+Rejected rows:
+  - Line 86 (kpi_id=cash_runway_weeks): row: Value error, value -999.0 outside the plausible range 0-60 for cash_runway_weeks
+  - Line 186 (kpi_id=dso_days): week_start: Input should be a valid date or datetime, day value is outside expected range
+  - Line 387 (kpi_id=gross_margin_pct): week_start: Input should be a valid date or datetime, day value is outside expected range
+  - Line 660 (kpi_id=inventory_days): week_start: Input should be a valid date or datetime, day value is outside expected range
+  - Line 789 (kpi_id=stockout_rate_pct): week_start: Input should be a valid date or datetime, day value is outside expected range
+  - Line 923 (kpi_id=otif_pct): value: Input should be a valid number, unable to parse string as a number
+  - Line 949 (kpi_id=first_pass_yield_pct): value: Input should be a valid number, unable to parse string as a number
+  - Line 1040 (kpi_id=first_pass_yield_pct): value: Input should be a valid number, unable to parse string as a number
+  - Line 1137 (kpi_id=supplier_on_time_pct): value: Input should be a valid number, unable to parse string as a number
+  - Line 1172 (kpi_id=customer_churn_pct): row: Value error, value -999.0 outside the plausible range 0-100 for customer_churn_pct
+  - Line 1190 (kpi_id=cash_runway_week): row: Value error, unknown kpi_id 'cash_runway_week'
+  - Line 1218 (kpi_id=customer_churn_pct): row: Value error, value -999.0 outside the plausible range 0-100 for customer_churn_pct
+  - Line 1250 (kpi_id=cash_runway_weeks, week_start=2024-12-02): duplicate reading for the same KPI and week, dropped
